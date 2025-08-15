@@ -243,6 +243,7 @@
           height: 4px;
           background: var(--primary);
           border-radius: 2px;
+           margin-bottom:10px;
       }
 
       /* Header Styles */
